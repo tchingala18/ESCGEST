@@ -1,0 +1,23 @@
+{
+  "name": "sge-backend",
+  "version": "1.0.0",
+  "description": "SGE - Sistema de Gestão Escolar (Backend PHP)",
+  "type": "project",
+  "require": {
+    "php": ">=7.4",
+    "vlucas/phpdotenv": "^5.5"
+  },
+  "autoload": {
+    "psr-4": {
+      "App\\": "app/"
+    }
+  },
+  "scripts": {
+    "start": "php -S localhost:8000 -t public"
+  },
+  "config": {
+    "platform": {
+      "php": "7.4"
+    }
+  }
+}
